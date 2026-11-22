@@ -5,6 +5,8 @@
 [![Python](https://img.shields.io/badge/Python-3.13-blue.svg)](requirements.txt)
 [![Node](https://img.shields.io/badge/Node.js-22-green.svg)](package.json)
 
+> 我的其它项目：[ontology-kb](https://github.com/lbh-banboo/ontology-kb) · [chanlun-v051](https://github.com/lbh-banboo/chanlun-v051) · [skillhub](https://github.com/lbh-banboo/skillhub) · [tuwen-content-studio](https://github.com/lbh-banboo/tuwen-content-studio)
+
 **EN**: A local-only interview teleprompter — it transcribes the interviewer's questions in real time, retrieves matching talking points from a Q&A bank you personally reviewed, and shows them on a prompt board. All data stays on your machine.
 
 面试实时提词系统：把对方的提问实时转写出来，从你自己审核过的题库里找出对应的回答要点，显示在提示板上。
